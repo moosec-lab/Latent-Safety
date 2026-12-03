@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments and secrets
+.env
+.venv/
+venv/
+configs/paths.env
+*keys*.txt
+
+# Downloaded / generated artifacts
+data/*.json
+checkpoints/
+results/
+wandb/
+*.pt
+*.safetensors
+slurm-*.out
